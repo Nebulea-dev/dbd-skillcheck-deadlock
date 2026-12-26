@@ -1,0 +1,19 @@
+<root>
+    <styles>
+        <include src="s2r://panorama/styles/skillcheck.vcss" />
+    </styles>
+    <scripts>
+        <include src="s2r://panorama/scripts/skillcheck.vjs" />
+    </scripts>
+    <Panel class="SkillCheckHost" hittest="false" hittestchildren="false">
+        <CitadelBinding id="SkillCheckJump" action="Mantle" hittest="false" />
+        <Panel id="SkillCheck" hittest="false" hittestchildren="false">
+            <Panel id="SkillCheckTrack">
+                <Panel id="SkillCheckGoodZone" />
+                <Panel id="SkillCheckPerfectZone" />
+                <Panel id="SkillCheckNeedle" />
+            </Panel>
+            <Label id="SkillCheckPrompt" text="SPACE" />
+        </Panel>
+    </Panel>
+</root>
